@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/space_gradient_background">
+
+    <!-- Animated Starfield Background -->
+    <ImageView
+        android:id="@+id/starfield_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/starfield_pattern"
+        android:alpha="0.3"
+        android:scaleType="center" />
+
+    <!-- Main Content -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="80dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Search Bar Container -->
+            <FrameLayout
+                android:id="@+id/search_bar_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp">
+
+                <!-- Holographic Search Bar -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/search_bar"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/holographic_search_background"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:padding="16dp">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_search"
+                            android:alpha="0.8"
+                            app:tint="#00F0FF" />
+
+                        <EditText
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="12dp"
+                            android:hint="Search by coordinates, text, or AI query"
+                            android:textColorHint="#66FFFFFF"
+                            android:textColor="#FFFFFF"
+                            android:background="@android:color/transparent"
+                            android:fontFamily="@font/orbitron"
+                            android:textSize="14sp" />
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_ai_spark"
+                            android:alpha="0.8"
+                            app:tint="#A64DFF" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+            </FrameLayout>
+
+            <!-- Planet Selection Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Observatory"
+                android:textColor="#00F0FF"
+                android:textSize="18sp"
+                android:fontFamily="@font/orbitron_bold"
+                android:layout_marginBottom="16dp"
+                android:drawablePadding="8dp"
+                app:drawableStartCompat="@drawable/ic_planet" />
+
+            <!-- Dataset Selection Carousel -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/planet_carousel"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:layout_marginBottom="24dp"
+                android:clipToPadding="false"
+                android:paddingHorizontal="8dp"
+                tools:listitem="@layout/item_planet_orb" />
+
+            <!-- LIVE SKY TONIGHT CARD -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_live_sky"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="#0A0A1A"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="8dp"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
+
+                <!-- Simple Gradient Border -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/neon_glow_border" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="20dp"
+                    android:gravity="center_vertical">
+
+                    <!-- Content Section -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <!-- Main Title -->
+                        <TextView
+                            android:id="@+id/tv_live_sky_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🌌 Live Sky Tonight"
+                            android:textColor="#00F0FF"
+                            android:textSize="20sp"
+                            android:fontFamily="@font/orbitron_bold"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <!-- Subtitle -->
+                        <TextView
+                            android:id="@+id/tv_live_sky_subtitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Track the ISS, planets &amp; constellations in real time"
+                            android:textColor="#CCCCCC"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/orbitron"
+                            android:lineSpacingMultiplier="1.2"
+                            android:layout_marginBottom="12dp" />
+
+                        <!-- Status Indicator -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <View
+                                android:id="@+id/live_indicator_dot"
+                                android:layout_width="8dp"
+                                android:layout_height="8dp"
+                                android:background="@drawable/live_indicator_dot"
+                                android:layout_marginEnd="8dp" />
+
+                            <TextView
+                                android:id="@+id/tv_live_status"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="ISS Currently Over: Loading..."
+                                android:textColor="#A64DFF"
+                                android:textSize="12sp"
+                                android:fontFamily="@font/orbitron" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <!-- ISS Icon Section -->
+                    <FrameLayout
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_marginStart="16dp">
+
+                        <!-- ISS Icon (using emoji for simplicity) -->
+                        <TextView
+                            android:id="@+id/iv_iss_icon"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:layout_gravity="center"
+                            android:text="🛰️"
+                            android:textSize="32sp"
+                            android:gravity="center"
+                            android:contentDescription="International Space Station" />
+
+                    </FrameLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Recent Discoveries Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Recent Discoveries"
+                    android:textColor="#FFADEB"
+                    android:textSize="18sp"
+                    android:fontFamily="@font/orbitron_bold"
+                    android:drawablePadding="8dp"
+                    app:drawableStartCompat="@drawable/ic_discovery" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="View All"
+                    android:textColor="#A64DFF"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/orbitron"
+                    android:background="@drawable/view_all_button_background"
+                    android:padding="8dp"
+                    android:clickable="true" />
+
+            </LinearLayout>
+
+            <!-- Recent Discoveries Grid -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/discovery_grid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                tools:listitem="@layout/item_discovery_card" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Stella Floating Action Button -->
+    <ImageView
+        android:id="@+id/fab_stella"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="24dp"
+        android:src="@drawable/ic_stella1"
+        android:scaleType="centerCrop"
+        android:background="@drawable/circle_background"
+        android:contentDescription="Open Stella AI Chat"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

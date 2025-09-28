@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="120dp"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <!-- Planet Container with Holographic Effect -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/planet_container"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        app:cardCornerRadius="50dp"
+        app:cardElevation="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/holographic_orb_background">
+
+        <FrameLayout
+            android:id="@+id/planet_orb"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/planet_orb_background">
+
+            <!-- Holographic Ring Effect -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/holographic_ring"
+                android:alpha="0.6" />
+
+            <!-- Planet Emoji -->
+            <TextView
+                android:id="@+id/planet_emoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textSize="32sp"
+                android:elevation="4dp"
+                android:shadowColor="#000000"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="4" />
+
+            <!-- Glow Overlay -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/neon_glow_overlay"
+                android:alpha="0.3" />
+
+        </FrameLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Planet Name -->
+    <TextView
+        android:id="@+id/planet_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:fontFamily="@font/orbitron"
+        android:gravity="center"
+        android:alpha="0.9"
+        android:shadowColor="#00F0FF"
+        android:shadowRadius="2" />
+
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Main body -->
+    <path
+        android:pathData="M12,20 L36,20 L36,28 L12,28 Z"
+        android:fillColor="#00F0FF" />
+    <!-- Solar panels -->
+    <path
+        android:pathData="M8,18 L12,18 L12,30 L8,30 Z"
+        android:fillColor="#FFD700" />
+    <path
+        android:pathData="M36,18 L40,18 L40,30 L36,30 Z"
+        android:fillColor="#FFD700" />
+    <!-- Communication dish -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,16 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+
+    <!-- Details -->
+    <path
+        android:pathData="M20,22 L28,22 L28,26 L20,26 Z"
+        android:fillColor="#004080" />
+</vector>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/annotationCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"
+    android:background="@drawable/holographic_card_background"
+    app:cardBackgroundColor="@color/holographic_background"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:strokeColor="@color/neon_purple"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <!-- Annotation Title -->
+        <TextView
+            android:id="@+id/annotationTitle"
+            style="@style/NeonTitleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Andromeda Galaxy Spiral Arms"
+            android:textColor="@color/neon_cyan"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Location and Date Container -->
+        <LinearLayout
+            android:id="@+id/metadataContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/annotationTitle">
+
+            <!-- Location Icon -->
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="6dp"
+                android:contentDescription="Location"
+                android:src="@drawable/ic_location"
+                android:tint="@color/neon_magenta" />
+
+            <!-- Location Text -->
+            <TextView
+                android:id="@+id/annotationLocation"
+                style="@style/HolographicCardText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="RA 00h 42m 44s, Dec +41° 16′ 09″"
+                android:textSize="12sp"
+                android:alpha="0.9" />
+
+            <!-- Date Icon -->
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="6dp"
+                android:contentDescription="Date"
+                android:src="@drawable/ic_calendar"
+                android:tint="@color/neon_magenta" />
+
+            <!-- Date Text -->
+            <TextView
+                android:id="@+id/annotationDate"
+                style="@style/HolographicCardText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2024-03-15"
+                android:textSize="12sp"
+                android:alpha="0.9" />
+
+        </LinearLayout>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/annotationDescription"
+            style="@style/HolographicCardText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:alpha="0.8"
+            android:lineSpacingExtra="2dp"
+            android:text="Beautiful spiral structure with distinct dust lanes visible in infrared spectrum."
+            android:textSize="13sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/metadataContainer" />
+
+        <!-- Decorative Neon Line -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:alpha="0.3"
+            android:background="@drawable/neon_gradient_line"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/annotationDescription" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

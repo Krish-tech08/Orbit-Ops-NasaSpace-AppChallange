@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Outer Neon Circle Glow -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M12,2
+                          C6.48,2 2,6.48 2,12
+                          s4.48,10 10,10
+                          10,-4.48 10,-10
+                          S17.52,2 12,2z"
+        android:alpha="0.9"/>
+
+    <!-- Square inside -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M10,10h4v4h-4z"/>
+
+    <!-- Arrow inside -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M12,7.5l-3,3v2.5h6v-2.5l-3,-3z"/>
+</vector>

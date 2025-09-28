@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OrbitOps</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="andromeda_galaxy">Andromeda Galaxy</string>
+    <string name="back">Back</string>
+    <string name="zoom_in">Zoom In</string>
+    <string name="zoom_out">Zoom Out</string>
+    <string name="toggle_rotation">Toggle Rotation</string>
+    <string name="reset_view">Reset View</string>
+    <string name="ar_mode">AR Mode</string>
+
+    <string name="galaxy_facts">Galaxy Facts</string>
+    <string name="recent_discoveries">Recent Discoveries</string>
+    <string name="distance_label">Distance:</string>
+    <string name="diameter_label">Diameter:</string>
+    <string name="stars_label">Stars:</string>
+    <string name="andromeda_distance">2.537 ± 0.1 Mly</string>
+    <string name="andromeda_diameter">220,000 ly</string>
+    <string name="andromeda_stars">~1 trillion</string>
+    <string name="loading_galaxy">Loading Galaxy Data…</string>
+
+    <!-- Placeholders for missing strings -->
+    <string name="space_map_description">Space Map</string>
+    <string name="search_description">Search</string>
+    <string name="image_explorer">Galaxy Explorer</string>
+    <string name="menu_description">Menu</string>
+    <string name="add_label_description">Add Label</string>
+    <string name="compare_mode_description">Compare Mode</string>
+    <string name="loading_space_data">Loading Space Data…</string>
+    <string name="title_discoveries">Discoveries</string>
+    <string name="section_suggestions">Past Discoveries</string>
+
+    <!-- Filter Chip Labels -->
+    <string name="filter_planets">Planets</string>
+    <string name="filter_exoplanets">Exoplanets</string>
+    <string name="filter_black_holes">Black Holes</string>
+    <string name="filter_galaxies">Galaxies</string>
+    <string name="filter_missions">Missions</string>
+    <string name="filter_astrobiology">Astrobiology</string>
+    <string name="filter_instruments">Instruments</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_discovery_thumbnail">Image of the discovery</string>
+    <string name="cd_read_more">Read more about this discovery</string>
+    <string name="cd_suggestion_thumbnail">Image of a past discovery</string>
+    <string name="discoveries_title">Discoveries</string>
+    <string name="suggestions_title">Suggestions</string>
+</resources>

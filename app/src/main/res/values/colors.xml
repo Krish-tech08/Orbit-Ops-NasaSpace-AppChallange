@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base & Neon Palette -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="neon_cyan">#00F0FF</color>
+    <color name="neon_purple">#A64DFF</color>
+    <color name="neon_magenta">#FF2ECC</color>
+    <color name="neon_orange">#FF6B35</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="neon_blue">#0080FF</color>
+    <color name="neon_cyan_light">#A0FFFF</color>
+
+    <!-- Background & Surface Palette -->
+    <color name="space_black">#0A0A1A</color>
+    <color name="space_dark">#151530</color>
+    <color name="holographic_background">#1A1A3A</color>
+    <color name="dark_panel">#1A1A25</color>
+    <color name="card_background">#252535</color>
+    <color name="image_placeholder">#2A2A3A</color>
+    <color name="holographic_surface">#1AFFFFFF</color> <!-- 10% white for a transparent card effect -->
+
+    <!-- Text Palette -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="text_hint">#66FFFFFF</color>
+    <color name="holographic_text">#E0E0FF</color>
+
+    <!-- UI Component Palette -->
+    <color name="bottom_nav_active">#00F0FF</color>
+    <color name="bottom_nav_inactive">#66FFFFFF</color>
+    <color name="shimmer_placeholder">#33C0C0C0</color>
+    <color name="overlay_dark">#80000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="neon_magenta_transparent">#3A2E3A</color>
+    <color name="neon_purple_transparent">#9D00FF</color>
+
+    <!-- Gradients & Effects -->
+    <color name="gradient_start">#FF00FF</color>
+    <color name="gradient_middle">#8A2BE2</color>
+    <color name="gradient_end">#00FFFF</color>
+    <color name="neon_cyan_alpha">#8000F0FF</color>
+    <color name="space_black_alpha">#800A0A1A</color>
+    <color name="neon_cyan_glow">#8000FFFF</color> <!-- 50% transparent neon_cyan for shadow/glow effect -->
+    <color name="neon_cyan_transparent">#4D00FFFF</color> <!-- 30% transparent neon_cyan for strokes -->
+</resources>

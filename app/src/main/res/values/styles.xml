@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base Application Theme -->
+    <style name="Theme.OrbitOps" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Material3 Primary Colors -->
+        <item name="colorPrimary">@color/neon_cyan</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorPrimaryContainer">@color/neon_cyan_transparent</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+
+        <!-- Material3 Secondary Colors -->
+        <item name="colorSecondary">@color/neon_magenta</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+        <item name="colorSecondaryContainer">@color/neon_magenta_transparent</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+
+        <!-- Material3 Tertiary Colors -->
+        <item name="colorTertiary">@color/neon_purple</item>
+        <item name="colorOnTertiary">@color/text_primary</item>
+        <item name="colorTertiaryContainer">@color/neon_purple_transparent</item>
+        <item name="colorOnTertiaryContainer">@color/text_primary</item>
+
+        <!-- Background Colors -->
+        <item name="android:colorBackground">@color/space_black</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorSurface">@color/holographic_background</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/holographic_surface</item>
+        <item name="colorOnSurfaceVariant">@color/text_primary</item>
+
+        <!-- Interactive Element Colors -->
+        <item name="colorOutline">@color/neon_cyan</item>
+        <item name="colorOutlineVariant">@color/neon_cyan_transparent</item>
+
+        <!-- System UI Colors -->
+        <item name="android:statusBarColor">@color/space_black</item>
+        <item name="android:navigationBarColor">@color/space_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Control Colors (This fixes switches, progress bars, etc.) -->
+        <item name="colorControlActivated">@color/neon_cyan</item>
+        <item name="colorControlHighlight">@color/neon_cyan_glow</item>
+        <item name="colorControlNormal">@color/text_hint</item>
+
+        <!-- Accent Color (Fallback for older components) -->
+        <item name="colorAccent">@color/neon_cyan</item>
+
+        <!-- Custom Chip Style -->
+        <item name="chipStyle">@style/FilterChip</item>
+
+        <!-- Bottom Navigation Colors -->
+        <item name="bottomNavigationStyle">@style/HolographicBottomNavigation</item>
+    </style>
+
+    <!-- Bottom Navigation Style -->
+    <style name="HolographicBottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/holographic_background</item>
+        <item name="itemIconTint">@color/bottom_nav_active</item>
+        <item name="itemTextColor">@color/bottom_nav_active</item>
+        <item name="itemRippleColor">@color/neon_cyan_glow</item>
+        <item name="elevation">8dp</item>
+    </style>
+
+    <!-- Style for title text -->
+    <style name="NeonTitleText">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="android:textColor">@color/neon_cyan</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:shadowColor">@color/neon_cyan_glow</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">8</item>
+    </style>
+
+    <style name="NeonTitleText.Small" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="android:textColor">@color/neon_magenta</item>
+    </style>
+
+    <!-- Bottom Navigation Text Styles -->
+    <style name="BottomNavigationTextActive" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/neon_cyan</item>
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="BottomNavigationTextInactive" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/text_hint</item>
+        <item name="android:fontFamily">@font/orbitron</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Search Bar Style -->
+    <style name="HolographicSearchBar" parent="Widget.Material3.SearchBar">
+        <item name="android:background">@drawable/holographic_search_background</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:fontFamily">@font/orbitron</item>
+    </style>
+
+    <!-- Card and Text Styles -->
+    <style name="HolographicCardText">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/orbitron</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowRadius">2</item>
+    </style>
+
+    <style name="HolographicCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/holographic_surface</item>
+        <item name="strokeColor">@color/neon_cyan_transparent</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">12dp</item>
+    </style>
+
+    <style name="HolographicCard.Small" parent="HolographicCard">
+        <item name="cardCornerRadius">8dp</item>
+    </style>
+    <style name="ExpandedTitleStyle" parent="TextAppearance.AppCompat.Large">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="CollapsedTitleStyle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Custom Chip Style -->
+    <style name="FilterChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_background_selector</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="chipStrokeColor">@color/neon_cyan</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style>
+
+    <!-- Switch Style -->
+    <style name="HolographicSwitch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="colorControlActivated">@color/neon_cyan</item>
+        <item name="colorSwitchThumbNormal">@color/text_hint</item>
+        <item name="android:colorForeground">@color/neon_cyan</item>
+        <item name="trackTint">@color/switch_track_selector</item>
+        <item name="thumbTint">@color/switch_thumb_selector</item>
+    </style>
+
+</resources>

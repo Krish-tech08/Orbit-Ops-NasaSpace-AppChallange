@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+
+    <!-- Stars (converted circles to paths) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,20 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M60,35 m-0.5,0 a0.5,0.5 0 1,0 1,0 a0.5,0.5 0 1,0 -1,0" />
+    <path
+        android:fillColor="#A64DFF"
+        android:pathData="M120,25 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M180,40 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M40,70 m-0.5,0 a0.5,0.5 0 1,0 1,0 a0.5,0.5 0 1,0 -1,0" />
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M100,85 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,90 m-0.5,0 a0.5,0.5 0 1,0 1,0 a0.5,0.5 0 1,0 -1,0" />
+
+    <!-- Constellation lines -->
+    <path
+        android:pathData="M20,20 L60,35 L120,25"
+        android:strokeWidth="0.5"
+        android:strokeColor="#33FFFFFF"
+        android:fillColor="@android:color/transparent" />
+    <path
+        android:pathData="M40,70 L100,85 L160,90"
+        android:strokeWidth="0.5"
+        android:strokeColor="#3300F0FF"
+        android:fillColor="@android:color/transparent" />
+
+</vector>

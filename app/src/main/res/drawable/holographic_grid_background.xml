@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base dark background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/space_black" />
+        </shape>
+    </item>
+
+    <!-- Grid pattern overlay -->
+    <!-- <item android:drawable="@drawable/holographic_grid_pattern" /> -->
+
+    <!-- Subtle gradient overlay -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:gradientRadius="80%"
+                android:startColor="@color/neon_cyan_alpha"
+                android:endColor="@android:color/transparent" />
+        </shape>
+    </item>
+</layer-list>

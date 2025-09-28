@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- item_live_sky_card.xml -->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_live_sky"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"
+    app:cardBackgroundColor="#0A0A1A"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    android:foreground="@drawable/live_sky_card_ripple"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <!-- Text Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_live_sky_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🌌 Live Sky"
+                android:textColor="#00F0FF"
+                android:textSize="16sp"
+                android:fontFamily="@font/orbitron_bold"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tv_live_sky_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Track ISS position and explore constellations"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp"
+                android:fontFamily="@font/orbitron" />
+
+            <TextView
+                android:id="@+id/tv_live_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Loading ISS position..."
+                android:textColor="#A64DFF"
+                android:textSize="11sp"
+                android:fontFamily="@font/orbitron"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+        <!-- Icon -->
+        <ImageView
+            android:id="@+id/iv_iss_icon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_iss_station"
+            android:contentDescription="ISS Icon"
+            android:alpha="0.9" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

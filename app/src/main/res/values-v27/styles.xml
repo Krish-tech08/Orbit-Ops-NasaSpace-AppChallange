@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <style name="Theme.OrbitOps" parent="Theme.Material3.DayNight.NoActionBar">
+                <!-- Material3 Primary Colors -->
+                <item name="colorPrimary">@color/neon_cyan</item>
+                <item name="colorOnPrimary">@color/text_primary</item>
+                <item name="colorPrimaryContainer">@color/neon_cyan_transparent</item>
+                <item name="colorOnPrimaryContainer">@color/text_primary</item>
+
+                <!-- Material3 Secondary Colors -->
+                <item name="colorSecondary">@color/neon_magenta</item>
+                <item name="colorOnSecondary">@color/text_primary</item>
+                <item name="colorSecondaryContainer">@color/neon_magenta_transparent</item>
+                <item name="colorOnSecondaryContainer">@color/text_primary</item>
+
+                <!-- Material3 Tertiary Colors -->
+                <item name="colorTertiary">@color/neon_purple</item>
+                <item name="colorOnTertiary">@color/text_primary</item>
+                <item name="colorTertiaryContainer">@color/neon_purple_transparent</item>
+                <item name="colorOnTertiaryContainer">@color/text_primary</item>
+
+                <!-- Background Colors -->
+                <item name="android:colorBackground">@color/space_black</item>
+                <item name="colorOnBackground">@color/text_primary</item>
+                <item name="colorSurface">@color/holographic_background</item>
+                <item name="colorOnSurface">@color/text_primary</item>
+                <item name="colorSurfaceVariant">@color/holographic_surface</item>
+                <item name="colorOnSurfaceVariant">@color/text_primary</item>
+
+                <!-- Interactive Element Colors -->
+                <item name="colorOutline">@color/neon_cyan</item>
+                <item name="colorOutlineVariant">@color/neon_cyan_transparent</item>
+
+                <!-- System UI Colors -->
+                <item name="android:statusBarColor">@color/space_black</item>
+                <item name="android:navigationBarColor">@color/space_black</item>
+                <item name="android:windowLightStatusBar">false</item>
+                <item name="android:windowLightNavigationBar">false</item>
+
+                <!-- Control Colors (This fixes switches, progress bars, etc.) -->
+                <item name="colorControlActivated">@color/neon_cyan</item>
+                <item name="colorControlHighlight">@color/neon_cyan_glow</item>
+                <item name="colorControlNormal">@color/text_hint</item>
+
+                <!-- Accent Color (Fallback for older components) -->
+                <item name="colorAccent">@color/neon_cyan</item>
+
+                <!-- Custom Chip Style -->
+                <item name="chipStyle">@style/FilterChip</item>
+
+                <!-- Bottom Navigation Colors -->
+                <item name="bottomNavigationStyle">@style/HolographicBottomNavigation</item>
+        </style>
+</resources>

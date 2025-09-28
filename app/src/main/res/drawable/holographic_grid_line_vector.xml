@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="12dp"
+    android:height="12dp"
+    android:viewportWidth="12"
+    android:viewportHeight="12">
+    <!-- Simple L-shape for grid lines -->
+    <path
+        android:strokeWidth="1"
+        android:strokeColor="#3300F0FF"
+        android:pathData="M0,11.5 L12,11.5 M11.5,0 L11.5,12"/>
+</vector>

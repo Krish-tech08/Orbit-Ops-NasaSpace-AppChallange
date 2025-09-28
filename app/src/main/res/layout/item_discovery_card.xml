@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="140dp"
+    android:layout_margin="8dp">
+
+    <!-- Holographic Discovery Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/discovery_card"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="8dp"
+        android:background="@drawable/holographic_card_background"
+        app:cardBackgroundColor="@android:color/transparent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/discovery_card_background">
+
+            <!-- Holographic Grid Overlay -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/holographic_grid_overlay"
+                android:alpha="0.2" />
+
+            <!-- Content Container -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:gravity="center_vertical">
+
+                <!-- Discovery Icon -->
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_discovery_star"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginBottom="8dp"
+                    android:alpha="0.8"
+                    app:tint="#00F0FF" />
+
+                <!-- Discovery Title -->
+                <TextView
+                    android:id="@+id/discovery_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/orbitron_bold"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:layout_marginBottom="4dp" />
+
+                <!-- Discovery Description -->
+                <TextView
+                    android:id="@+id/discovery_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#AAAAAA"
+                    android:textSize="10sp"
+                    android:fontFamily="@font/orbitron"
+                    android:gravity="center"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    android:alpha="0.8" />
+
+            </LinearLayout>
+
+            <!-- Neon Border Glow -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/neon_border_glow"
+                android:alpha="0.4" />
+
+        </FrameLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- NEW Badge for recent discoveries -->
+    <TextView
+        android:id="@+id/new_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="4dp"
+        android:text="NEW"
+        android:textColor="#FF2ECC"
+        android:textSize="8sp"
+        android:fontFamily="@font/orbitron_bold"
+        android:background="@drawable/new_badge_background"
+        android:padding="4dp"
+        android:visibility="gone"
+        android:elevation="10dp" />
+
+</FrameLayout>
