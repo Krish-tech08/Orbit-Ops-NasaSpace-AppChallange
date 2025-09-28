@@ -97,16 +97,9 @@ To showcase the app in a hackathon:
 
 ---
 
-## 7. 🔐 API Keys
 
-Store sensitive keys in `local.properties` (do not commit to GitHub):
 
-```properties
-groq.api.key=YOUR_GROQ_API_KEY
-nasa.api.key=YOUR_NASA_API_KEY
-Read them in your Android app via BuildConfig.GROQ_API_KEY and BuildConfig.NASA_API_KEY.
-
-8. 📂 Project Structure
+7. 📂 Project Structure
 AiService.kt → Handles Groq API calls for Stella chatbot
 
 ExplorerActivity.kt → Zoomable NASA tiles & annotations
@@ -117,7 +110,7 @@ ISSActivity.kt → Real-time ISS location & speed
 
 FirebaseManager.kt → Firestore interactions for labels & annotations
 
-9. ⚡ Future Enhancements
+8. ⚡ Future Enhancements
 TFLite-based auto-detection of space phenomena
 
 User badges for discoveries
@@ -126,7 +119,7 @@ Multi-user collaborative annotation
 
 AI-generated insights & suggestions for unexplored areas
 
-10. 📌 References
+9. 📌 References
 NASA GIBS API
 
 Mars Trek / Moon Trek
